@@ -1,0 +1,140 @@
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 300%;
+  background: #f4f4f4;
+  background-size: cover;
+  background-position: center;
+  padding: 10px 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+
+}
+
+/* Container layout */
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo + title */
+#branding {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+#branding img {
+  width: 60px;
+  height: auto;
+}
+
+#branding h1 {
+  font-size: 20px;
+  color: #333;
+}
+
+.highlight {
+  color: #e74c3c;
+}
+
+/* Navigation menu */
+ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+  margin: 0;
+  padding: 0;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+ul li.current a {
+  color: #e74c3c;
+  /* highlight active link */
+}
+
+/* Push content down so it won’t hide under header */
+section {
+  padding: 100px 100px;
+  margin-top: 20px;
+  background-color: skyblue;
+}
+
+img {
+  width: 300px;
+  /* set width */
+  height: auto;
+  /* keeps the aspect ratio */
+  border-radius: 30px;
+  /* rounded corners */
+}
+
+.intro {
+  background: skyblue;
+  padding: 90px;
+  text-align: center;
+}
+
+h2 {
+  padding: 20px; 
+  border-radius: 20px;
+  font-size: 30px;
+}
+
+.goal {
+  font-weight: bold;
+  /* makes the whole line bold */
+  font-size: 16px;
+  /* you can adjust size */
+  color: darkblue;
+  /* optional: change color */
+}
+
+p {
+  font-size: 20px;
+}
+
+h3 {
+  font-size: 30px;
+  color: #e74c3c;
+  padding: 10px;
+}
+
+.Hobbies {
+  font-size: 25px;
+}
+
+footer {
+  background-color: white;
+  color: black;
+  text-align: center;
+  width: 100%;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  font-family: Arial, san-serif;
+  font-size: 14px;
+}
+
+footer a {
+  color: highlight;
+  text-decoration: none;
+}
+
+footer a:hover {
+  text-decoration: underline;
+}
+
+h4 {
+  font-size: 30px;
+}
